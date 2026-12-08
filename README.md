@@ -4,7 +4,7 @@
 
 I build tools for running and troubleshooting systems: routing work across agent containers, monitoring a homelab, adapting API clients, and collecting Windows crash evidence remotely.
 
-Based in Ontario, Canada. Currently working on agentic evaluation tooling and unattended automation on self-hosted hardware.
+Based in Mississauga, Ontario, Canada. Currently working as an AI evaluation contractor, remote — rubric-based rating, preference ranking and instruction-compliance review — while building agentic evaluation tooling and unattended automation on self-hosted hardware.
 
 [Explore my repositories](https://github.com/Arxchitect-tn?tab=repositories) · [Project highlights](#project-highlights) · [Engineering-focus](#engineering-focus)
 
